@@ -1,0 +1,31 @@
+{
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "durationSec": 10.238,
+  "events": [
+    {
+      "index": 0,
+      "action": "goto",
+      "url": "http://localhost:5173/",
+      "tSec": 3.058
+    },
+    {
+      "index": 1,
+      "action": "hover",
+      "selector": ".grid-kpi",
+      "tSec": 6.924,
+      "box": {
+        "x": 304,
+        "y": 111,
+        "w": 1536,
+        "h": 82,
+        "cx": 1072,
+        "cy": 152,
+        "nx": 0.5583,
+        "ny": 0.1407
+      }
+    }
+  ]
+}

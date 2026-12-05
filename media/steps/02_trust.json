@@ -1,0 +1,5 @@
+[
+  { "action": "goto", "path": "/", "waitMs": 2000 },
+  { "action": "click", "selector": "button.nav-item:has-text('Guard Console')", "waitMs": 2200 },
+  { "action": "click", "selector": "button.nav-item:has-text('Agent Cards')", "waitMs": 2200 }
+]

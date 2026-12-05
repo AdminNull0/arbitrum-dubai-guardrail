@@ -1,0 +1,23 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Segoe UI,46,&H00FFFFFF,&H0000D4FF,&H00121218,&HB4090B10,1,0,0,0,100,100,0,0,3,3,0,2,120,120,62,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:06.03,Default,,0,0,0,,On-chain payments are final. One typo, one\Nmalicious agent, and the funds are gone.
+Dialogue: 0,0:00:06.03,0:00:12.50,Default,,0,0,0,,Guardrail wraps every transfer in a Solidity\Nvault on Arbitrum, with three enforceable guardrails.
+Dialogue: 0,0:00:12.50,0:00:17.50,Default,,0,0,0,,First, the vendor binds a handle on chain —\Nvendor.guardrail.
+Dialogue: 0,0:00:17.50,0:00:22.00,Default,,0,0,0,,The payer funds gUSD into escrow, locked in\Nthe vault.
+Dialogue: 0,0:00:22.00,0:00:26.43,Default,,0,0,0,,The vendor settles and funds release, or the\Npayer cancels and recovers every cent.
+Dialogue: 0,0:00:26.43,0:00:32.00,Default,,0,0,0,,Escrow is a state machine inside GuardVault:\Nescrowed, settled, or cancelled.
+Dialogue: 0,0:00:32.00,0:00:37.78,Default,,0,0,0,,No off-chain oracle, no custodian. The\Ncontract itself is the source of truth.
+Dialogue: 0,0:00:37.78,0:00:43.00,Default,,0,0,0,,Six tests passing, four live on-chain proofs\Non Arbitrum Sepolia.
+Dialogue: 0,0:00:43.00,0:00:47.80,Default,,0,0,0,,All receipts status one. Every guardrail is\Nverifiable on Arbiscan.
+Dialogue: 0,0:00:47.80,0:00:53.25,Default,,0,0,0,,Guardrail. Payments un-ruggable. Repo and live\Naddresses in the description.

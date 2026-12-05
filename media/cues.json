@@ -1,0 +1,12 @@
+[
+  { "start": 0.0, "end": 6.025, "text": "On-chain payments are final. One typo, one malicious agent, and the funds are gone." },
+  { "start": 6.025, "end": 12.5, "text": "Guardrail wraps every transfer in a Solidity vault on Arbitrum, with three enforceable guardrails." },
+  { "start": 12.5, "end": 17.5, "text": "First, the vendor binds a handle on chain — vendor.guardrail." },
+  { "start": 17.5, "end": 22.0, "text": "The payer funds gUSD into escrow, locked in the vault." },
+  { "start": 22.0, "end": 26.425, "text": "The vendor settles and funds release, or the payer cancels and recovers every cent." },
+  { "start": 26.425, "end": 32.0, "text": "Escrow is a state machine inside GuardVault: escrowed, settled, or cancelled." },
+  { "start": 32.0, "end": 37.775, "text": "No off-chain oracle, no custodian. The contract itself is the source of truth." },
+  { "start": 37.775, "end": 43.0, "text": "Six tests passing, four live on-chain proofs on Arbitrum Sepolia." },
+  { "start": 43.0, "end": 47.8, "text": "All receipts status one. Every guardrail is verifiable on Arbiscan." },
+  { "start": 47.8, "end": 53.25, "text": "Guardrail. Payments un-ruggable. Repo and live addresses in the description." }
+]

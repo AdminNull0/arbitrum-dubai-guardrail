@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <style>
+      .bg { fill: #0a0e1a; }
+      .panel { fill: #111827; stroke: #1f2937; stroke-width: 1.5; }
+      .hairline { stroke: #1f2937; stroke-width: 1; fill: none; }
+      .amber { fill: #f59e0b; }
+      .amber-stroke { stroke: #f59e0b; stroke-width: 2.5; fill: none; }
+      .ok { fill: #10b981; }
+      .ok-stroke { stroke: #10b981; stroke-width: 2.5; fill: none; }
+      .warn { fill: #f59e0b; }
+      .text-1 { fill: #f8fafc; font-family: ui-sans-serif, system-ui, sans-serif; }
+      .text-2 { fill: #94a3b8; font-family: ui-sans-serif, system-ui, sans-serif; }
+      .text-3 { fill: #64748b; font-family: ui-sans-serif, system-ui, sans-serif; }
+      .mono { font-family: ui-monospace, "Cascadia Code", monospace; }
+      .label { font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
+      .title { font-size: 44px; font-weight: 700; letter-spacing: -0.015em; }
+      .node-title { font-size: 22px; font-weight: 600; }
+      .node-sub { font-size: 14px; }
+      .sub { font-size: 18px; }
+      .chip { font-size: 13px; font-weight: 600; }
+    </style>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#f59e0b"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" width="1920" height="1080"/>
+
+  <line class="hairline" x1="80" y1="120" x2="1840" y2="120"/>
+  <text x="80" y="92" class="text-3 label mono">GUARDRAIL · TECHNICAL TRADE-OFF</text>
+  <text x="80" y="200" class="text-1 title">Escrow is a state machine inside the contract</text>
+
+  <!-- Escrowed node -->
+  <rect class="panel" x="80" y="340" width="460" height="180" rx="6"/>
+  <rect x="80" y="340" width="6" height="180" rx="3" class="amber"/>
+  <text x="112" y="392" class="text-1 node-title">Escrowed</text>
+  <text x="112" y="422" class="text-2 node-sub mono">funds locked in GuardVault</text>
+  <text x="112" y="448" class="text-3 node-sub">review window ticking</text>
+  <text x="112" y="492" class="text-3 chip">STATE 1</text>
+
+  <!-- Settled node -->
+  <rect class="panel" x="980" y="260" width="460" height="180" rx="6"/>
+  <rect x="980" y="260" width="6" height="180" rx="3" class="ok"/>
+  <text x="1012" y="312" class="text-1 node-title">Settled</text>
+  <text x="1012" y="342" class="text-2 node-sub mono">gUSD released to payee</text>
+  <text x="1012" y="368" class="text-3 node-sub">irreversible on-chain</text>
+  <text x="1012" y="412" class="text-3 chip">STATE 2</text>
+
+  <!-- Cancelled node -->
+  <rect class="panel" x="980" y="500" width="460" height="180" rx="6"/>
+  <rect x="980" y="500" width="6" height="180" rx="3" class="warn"/>
+  <text x="1012" y="552" class="text-1 node-title">Cancelled</text>
+  <text x="1012" y="582" class="text-2 node-sub mono">funds returned to payer</text>
+  <text x="1012" y="608" class="text-3 node-sub">full recovery, no custodian</text>
+  <text x="1012" y="652" class="text-3 chip">STATE 3</text>
+
+  <!-- arrows -->
+  <path d="M 540 400 C 760 360, 800 340, 980 340" class="amber-stroke" marker-end="url(#arrow-amber)"/>
+  <text x="700" y="326" class="text-3 sub mono">settlePayment()</text>
+
+  <path d="M 540 460 C 760 500, 800 560, 980 580" class="amber-stroke" marker-end="url(#arrow-amber)"/>
+  <text x="700" y="526" class="text-3 sub mono">cancelPayment()</text>
+
+  <line class="hairline" x1="80" y1="780" x2="1840" y2="780"/>
+  <text x="80" y="830" class="text-2 sub">No off-chain oracle. No custodian. The Solidity contract is the single source of truth.</text>
+  <text x="80" y="866" class="text-3 sub mono">GuardVault.sol · Arbitrum Sepolia · 0x4aAC2779946F14AF67Dd1088ac3F07f07a9681A9</text>
+</svg>

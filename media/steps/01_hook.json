@@ -1,0 +1,4 @@
+[
+  { "action": "goto", "path": "/", "waitMs": 3500 },
+  { "action": "hover", "selector": ".grid-kpi", "waitMs": 2500 }
+]

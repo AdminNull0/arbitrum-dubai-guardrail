@@ -1,0 +1,7 @@
+[
+  { "action": "goto", "path": "/", "waitMs": 2500 },
+  { "action": "click", "selector": "button.nav-item:has-text('Guard Console')", "waitMs": 3000 },
+  { "action": "scroll", "selector": ".panel", "waitMs": 2000 },
+  { "action": "click", "selector": "button.nav-item:has-text('Audit Ledger')", "waitMs": 3000 },
+  { "action": "hover", "selector": "table.data", "waitMs": 2500 }
+]

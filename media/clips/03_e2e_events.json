@@ -1,0 +1,69 @@
+{
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "durationSec": 17.209,
+  "events": [
+    {
+      "index": 0,
+      "action": "goto",
+      "url": "http://localhost:5173/",
+      "tSec": 2.151
+    },
+    {
+      "index": 1,
+      "action": "click",
+      "selector": "button.nav-item:has-text('Guard Console')",
+      "tSec": 5.038,
+      "box": {
+        "x": 12,
+        "y": 140,
+        "w": 199,
+        "h": 28,
+        "cx": 112,
+        "cy": 154,
+        "nx": 0.0583,
+        "ny": 0.1426
+      }
+    },
+    {
+      "index": 2,
+      "action": "scroll",
+      "selector": ".panel",
+      "tSec": 8.13
+    },
+    {
+      "index": 3,
+      "action": "click",
+      "selector": "button.nav-item:has-text('Audit Ledger')",
+      "tSec": 10.52,
+      "box": {
+        "x": 12,
+        "y": 198,
+        "w": 199,
+        "h": 28,
+        "cx": 112,
+        "cy": 213,
+        "nx": 0.0583,
+        "ny": 0.1972
+      }
+    },
+    {
+      "index": 4,
+      "action": "hover",
+      "selector": "table.data",
+      "tSec": 13.896,
+      "box": {
+        "x": 305,
+        "y": 152,
+        "w": 1534,
+        "h": 98,
+        "cx": 1072,
+        "cy": 201,
+        "nx": 0.5583,
+        "ny": 0.1861
+      }
+    }
+  ]
+}

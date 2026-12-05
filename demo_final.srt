@@ -1,0 +1,49 @@
+1
+00:00:00,000 --> 00:00:06,025
+On-chain payments are final. One typo, one
+malicious agent, and the funds are gone.
+
+2
+00:00:06,025 --> 00:00:12,500
+Guardrail wraps every transfer in a Solidity
+vault on Arbitrum, with three enforceable guardrails.
+
+3
+00:00:12,500 --> 00:00:17,500
+First, the vendor binds a handle on chain —
+vendor.guardrail.
+
+4
+00:00:17,500 --> 00:00:22,000
+The payer funds gUSD into escrow, locked in
+the vault.
+
+5
+00:00:22,000 --> 00:00:26,425
+The vendor settles and funds release, or the
+payer cancels and recovers every cent.
+
+6
+00:00:26,425 --> 00:00:32,000
+Escrow is a state machine inside GuardVault:
+escrowed, settled, or cancelled.
+
+7
+00:00:32,000 --> 00:00:37,775
+No off-chain oracle, no custodian. The
+contract itself is the source of truth.
+
+8
+00:00:37,775 --> 00:00:43,000
+Six tests passing, four live on-chain proofs
+on Arbitrum Sepolia.
+
+9
+00:00:43,000 --> 00:00:47,800
+All receipts status one. Every guardrail is
+verifiable on Arbiscan.
+
+10
+00:00:47,800 --> 00:00:53,250
+Guardrail. Payments un-ruggable. Repo and live
+addresses in the description.
