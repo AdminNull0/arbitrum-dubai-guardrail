@@ -1,0 +1,99 @@
+/* ============================================================================
+   Guardrail — Design Tokens
+   Principles (Linear / Stripe / Vercel 2025-26):
+   - Dark canvas IS the whitespace; separate by surface panels, not padding gaps.
+   - Density over air; the table is the protagonist.
+   - ONE accent (amber) for CTAs/links/focus/active-nav only.
+   - Status colors ONLY for real state.
+   ============================================================================ */
+:root {
+  color-scheme: dark;
+
+  --ui-font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI Variable Text",
+    "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --ui-font-mono: ui-monospace, "SFMono-Regular", "JetBrains Mono", "Cascadia Code",
+    Consolas, "Liberation Mono", monospace;
+
+  /* type scale — denser at the small end (Stripe pattern) */
+  --ui-fs-2xs: 0.6875rem;
+  --ui-fs-xs:  0.75rem;
+  --ui-fs-sm:  0.8125rem;
+  --ui-fs-base: 0.875rem;
+  --ui-fs-md:  0.9375rem;
+  --ui-fs-lg:  1rem;
+  --ui-fs-xl:  1.125rem;
+  --ui-fs-2xl: 1.375rem;
+
+  --ui-lh-tight: 1.15;
+  --ui-lh-snug:  1.3;
+  --ui-lh-normal: 1.55;
+  --ui-ls-tight: -0.015em;
+  --ui-ls-wide:  0.08em;
+
+  /* 4px grid */
+  --ui-s1: 0.25rem;
+  --ui-s2: 0.5rem;
+  --ui-s3: 0.75rem;
+  --ui-s4: 1rem;
+  --ui-s5: 1.25rem;
+  --ui-s6: 1.5rem;
+
+  /* radii — tight */
+  --ui-r-xs: 3px;
+  --ui-r-sm: 4px;
+  --ui-r-md: 5px;
+  --ui-r-lg: 6px;
+  --ui-r-xl: 8px;
+  --ui-r-full: 999px;
+
+  /* graphite scale */
+  --ui-g-1000: oklch(0.135 0.006 265);
+  --ui-g-950:  oklch(0.175 0.007 265);
+  --ui-g-900:  oklch(0.210 0.008 265);
+  --ui-g-850:  oklch(0.250 0.009 265);
+  --ui-g-800:  oklch(0.300 0.010 265);
+  --ui-g-700:  oklch(0.400 0.010 265);
+
+  --ui-canvas:    var(--ui-g-1000);
+  --ui-surface-1: var(--ui-g-950);
+  --ui-surface-2: var(--ui-g-900);
+  --ui-surface-3: var(--ui-g-850);
+
+  --ui-border:        color-mix(in oklch, var(--ui-g-700) 50%, transparent);
+  --ui-border-strong: var(--ui-g-700);
+
+  --ui-text-1: oklch(0.970 0.004 92);
+  --ui-text-2: oklch(0.720 0.008 265);
+  --ui-text-3: oklch(0.540 0.010 265);
+
+  /* amber accent — CTAs, links, focus, active-nav only */
+  --ui-accent:      oklch(0.800 0.150 76);
+  --ui-accent-hi:   oklch(0.860 0.150 76);
+  --ui-accent-tint: color-mix(in oklch, var(--ui-accent) 12%, transparent);
+  --ui-on-accent:   var(--ui-g-1000);
+
+  /* status — real state only */
+  --ui-ok:     oklch(0.780 0.150 150);
+  --ui-ok-tint: color-mix(in oklch, var(--ui-ok) 12%, transparent);
+  --ui-warn:   oklch(0.800 0.150 76);
+  --ui-warn-tint: color-mix(in oklch, var(--ui-warn) 12%, transparent);
+  --ui-danger: oklch(0.680 0.190 28);
+  --ui-danger-tint: color-mix(in oklch, var(--ui-danger) 12%, transparent);
+
+  --ui-shadow-sm: 0 1px 2px oklch(0 0 0 / 0.2);
+
+  --ui-sidebar-w: 14rem;
+  --ui-topbar-h:  3rem;
+  --ui-content-max: 96rem;
+
+  --ui-ease: cubic-bezier(0.2, 0, 0, 1);
+  --ui-dur-fast: 120ms;
+  --ui-dur: 180ms;
+}
+
+@supports (color: color(display-p3 0 0 0)) {
+  :root {
+    --ui-accent:    color(display-p3 0.98 0.69 0.16);
+    --ui-accent-hi: color(display-p3 1 0.78 0.30);
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "guardrail-contracts",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "test": "npx hardhat test",
+    "gen:deployer": "node scripts/gen-deployer.mjs",
+    "deploy:arbitrum": "node scripts/deploy-arbitrum.mjs",
+    "prove:arbitrum": "node scripts/prove-arbitrum.mjs"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^3.0.8",
+    "chai": "^4.5.0",
+    "dotenv": "^16.4.7",
+    "ethers": "^6.13.5",
+    "hardhat": "^2.22.19"
+  },
+  "dependencies": {
+    "viem": "^2.23.0"
+  }
+}

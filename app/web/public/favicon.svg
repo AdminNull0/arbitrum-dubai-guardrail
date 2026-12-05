@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Guardrail logo">
+  <title>Guardrail</title>
+  <style>
+    .gr-frame { fill: oklch(0.196 0.022 262); stroke: oklch(0.72 0.147 240); }
+    .gr-shield { stroke: oklch(0.72 0.147 240); }
+    .gr-check { stroke: oklch(0.972 0.005 262); }
+    @media (prefers-color-scheme: light) {
+      .gr-frame { fill: oklch(0.97 0.005 262); stroke: oklch(0.55 0.15 235); }
+      .gr-shield { stroke: oklch(0.55 0.15 235); }
+      .gr-check { stroke: oklch(0.20 0.02 262); }
+    }
+  </style>
+  <rect class="gr-frame" x="2" y="2" width="28" height="28" rx="7" stroke-width="1.75" />
+  <path class="gr-shield" d="M16 6.5L23.5 9.5V15.5C23.5 20.2 20.2 23.8 16 25.5C11.8 23.8 8.5 20.2 8.5 15.5V9.5L16 6.5Z" fill="none" stroke-width="1.75" stroke-linejoin="round" />
+  <path class="gr-check" d="M12.5 16L14.9 18.4L19.8 13.4" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

@@ -1,0 +1,48 @@
+{
+  "mode": "testnet",
+  "deployedAt": "2026-12-05T09:56:50.752Z",
+  "chain": {
+    "chainId": 421614,
+    "name": "Arbitrum Sepolia",
+    "rpcUrl": "https://sepolia-rollup.arbitrum.io/rpc",
+    "explorerUrl": "https://sepolia.arbiscan.io",
+    "faucetUrl": "https://faucet.quicknode.com/arbitrum/sepolia",
+    "nativeSymbol": "ETH"
+  },
+  "contracts": {
+    "gusd": "0xd7ACCC1e7bD02bC7e007f23F00D21C7427bAa2A5",
+    "gusdDecimals": 18,
+    "vault": "0x4aAC2779946F14AF67Dd1088ac3F07f07a9681A9",
+    "deployTxHash": "0x992b1d4510ddcda1a4dca2ec6c25fbacecaf3368764567eea97f8c221a0bada7"
+  },
+  "proofs": [
+    {
+      "step": 1,
+      "label": "Register Verified Payee (CoP)",
+      "txHash": "0x169a2cf6711697df8fd3f4c255d3ce92ae56adb722d9fbd9f5d9a368bb029b2f",
+      "detail": "vendor.guardrail bound on-chain"
+    },
+    {
+      "step": 2,
+      "label": "Cancellable Escrow + 1-Click Refund",
+      "txHash": "0x6e85e6f5b31c57647bc289328e8cc05b321bb15c80f652bb9443118c6920c388",
+      "escrowTxHash": "0xa0bd9f5b6fbb18a9cafff1496b23cf58e75ef0636130114b267214902143009c",
+      "detail": "Payment #1 cancelled; 100 gUSD recovered"
+    },
+    {
+      "step": 3,
+      "label": "Scoped AI Agent Payment",
+      "txHash": "0xd03d89c79c05cb573f2fbd8a3405fb17c7cdb448b2df755cba159b16956207d2",
+      "policyTxHash": "0x877021827044003359e50508794ef01f5280d1452c86acae1a6dc0b327c45094",
+      "detail": "Agent escrowed 150 gUSD as Payment #2"
+    },
+    {
+      "step": 4,
+      "label": "Verified Settlement + Agent Kill-Switch",
+      "txHash": "0x605910bb843ccc4c70dcb1437bae1da7cbd5239db0dd1f2800f993af3b6580b2",
+      "revokeTxHash": "0x413c46f82819c9995bff2f49cd57ee0fa6483b891ea75dbdf4c3914f17083c1d",
+      "detail": "Vendor settled 150 gUSD; agent card revoked"
+    }
+  ],
+  "provedAt": "2026-12-05T09:57:50.600Z"
+}

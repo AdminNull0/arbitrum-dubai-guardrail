@@ -1,0 +1,7 @@
+name = "guardrail-risk-worker"
+main = "src/index.ts"
+compatibility_date = "2025-11-01"
+
+[vars]
+ARBITRUM_SEPOLIA_RPC_URL = "https://sepolia-rollup.arbitrum.io/rpc"
+ALLOWED_ORIGINS = "https://guardrail-pay.pages.dev,http://localhost:5173"

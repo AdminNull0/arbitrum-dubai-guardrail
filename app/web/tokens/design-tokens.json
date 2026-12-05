@@ -1,0 +1,39 @@
+{
+  "$schema": "https://tr.designtokens.org/format/",
+  "primitive": {
+    "slate": {
+      "950": { "$type": "color", "$value": "oklch(0.115 0.015 250)" },
+      "900": { "$type": "color", "$value": "oklch(0.155 0.018 250)" },
+      "850": { "$type": "color", "$value": "oklch(0.195 0.018 250)" },
+      "700": { "$type": "color", "$value": "oklch(0.285 0.018 250)" },
+      "500": { "$type": "color", "$value": "oklch(0.62 0.015 245)" },
+      "200": { "$type": "color", "$value": "oklch(0.84 0.01 245)" },
+      "50":  { "$type": "color", "$value": "oklch(0.96 0.006 240)" }
+    },
+    "teal": {
+      "500": { "$type": "color", "$value": "oklch(0.74 0.14 185)" },
+      "400": { "$type": "color", "$value": "oklch(0.80 0.12 185)" }
+    },
+    "emerald": { "500": { "$type": "color", "$value": "oklch(0.74 0.17 152)" } },
+    "amber":   { "500": { "$type": "color", "$value": "oklch(0.78 0.16 78)" } },
+    "crimson": { "500": { "$type": "color", "$value": "oklch(0.66 0.21 26)" } }
+  },
+  "semantic": {
+    "surface": {
+      "canvas":   { "$type": "color", "$value": "{primitive.slate.950}" },
+      "panel":    { "$type": "color", "$value": "{primitive.slate.900}" },
+      "recessed": { "$type": "color", "$value": "{primitive.slate.850}" }
+    },
+    "text": {
+      "primary":   { "$type": "color", "$value": "{primitive.slate.50}" },
+      "secondary": { "$type": "color", "$value": "{primitive.slate.200}" },
+      "muted":     { "$type": "color", "$value": "{primitive.slate.500}" }
+    },
+    "border": {
+      "subtle": { "$type": "color", "$value": "{primitive.slate.700}" }
+    },
+    "accent": {
+      "primary": { "$type": "color", "$value": "{primitive.teal.500}" }
+    }
+  }
+}
