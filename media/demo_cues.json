@@ -1,0 +1,10 @@
+[
+  { "start": 0.0, "end": 10.275, "text": "This live overview reads Arbitrum Sepolia: one registered payee, 150 gUSD settled, and 100 gUSD recovered." },
+  { "start": 10.625, "end": 18.95, "text": "Step one binds vendor.guardrail to its wallet in the vault. The transaction receipt is available for anyone to inspect." },
+  { "start": 19.3, "end": 28.45, "text": "The proof loop then records a 100 gUSD escrow refund, a capped agent payment, and a verified settlement with revocation." },
+  { "start": 28.8, "end": 40.95, "text": "The Audit Ledger reads GuardVault directly: 150 gUSD settled and 100 gUSD cancelled before settlement. The proof walkthrough provides their receipts." },
+  { "start": 41.3, "end": 51.55, "text": "Escrow has three contract states: pending, settled, or cancelled. The payer can cancel during the review window or release early; after the window, settlement sends funds to the recorded recipient." },
+  { "start": 51.9, "end": 59.45, "text": "Agent authority is bounded by an owner-set per-transaction cap and daily spending limit. The owner can require a registered payee handle and revoke the signer on-chain." },
+  { "start": 59.8, "end": 69.65, "text": "Six contract tests pass, and all four Arbitrum Sepolia proof receipts have status one. Every transaction hash is verifiable on Arbiscan." },
+  { "start": 70.0, "end": 77.8, "text": "Explore the live app and source. Guardrail makes payment rules execute on-chain, before funds are out of your control." }
+]

@@ -1,0 +1,10 @@
+[
+  { "start": 0.0, "end": 7.3, "text": "On-chain payments are final. A copied-address mistake or an overpowered agent can make a loss permanent." },
+  { "start": 7.7, "end": 14.6, "text": "Guardrail adds enforceable rules before tokens move, without asking a new custodian to hold the funds." },
+  { "start": 15.0, "end": 23.95, "text": "A payee binds a readable handle to a payout address on-chain. Before escrow, Guardrail checks that the submitted recipient matches the registered handle." },
+  { "start": 24.35, "end": 33.025, "text": "Funds stay inside GuardVault during the review window. The payer can cancel and recover the escrowed tokens, or release them early." },
+  { "start": 33.425, "end": 42.5, "text": "Agent policies enforce an owner-defined per-transaction cap and daily spending limit, can require a registered payee handle, and can be revoked on-chain at any time." },
+  { "start": 42.9, "end": 52.825, "text": "Guardrail is live on Arbitrum Sepolia. Four proof transactions show payee registration, escrow refund, agent payment, and settlement." },
+  { "start": 53.225, "end": 60.5, "text": "Six contract tests pass. All four proof receipts returned status one and can be inspected on Arbiscan." },
+  { "start": 60.9, "end": 67.8, "text": "Try the live console and inspect every proof. Guardrail makes payment rules executable on-chain." }
+]

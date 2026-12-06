@@ -8,7 +8,7 @@ import { IGUSD } from "./interfaces/IGUSD.sol";
  * @notice Fail-closed gUSD payment guard on Arbitrum Sepolia (Chain ID 421614):
  *         1. On-chain Confirmation of Payee (CoP) handle registry.
  *         2. Time-locked cancellable gUSD escrow (human + EIP-3009 paths).
- *         3. Scoped AI agent authorization cards with per-tx + rolling 24h daily spend caps & kill switch.
+ *         3. Scoped agent authorization cards with per-transaction and UTC-day spend caps & kill switch.
  */
 contract GuardVault {
     error ReentrancyBlocked();

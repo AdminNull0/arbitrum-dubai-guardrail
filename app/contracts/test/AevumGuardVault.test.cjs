@@ -122,7 +122,7 @@ describe("GuardVault End-to-End Suite (6-decimal tUSD8)", function () {
     await expectCustomError(vault.connect(payer).cancelPayment(2), vault, "CancelWindowExpired");
   });
 
-  it("enforces AI agent per-tx cap, rolling 24h daily cap, instant kill-switch, and human cancellation of agent escrow", async function () {
+  it("enforces agent per-tx cap, UTC-day spending cap, kill-switch, and human cancellation of agent escrow", async function () {
     const { gusd, vault, payer, vendor, agent, u } = await deployFixture();
     await vault.connect(vendor).registerPayee("api.aevum", ethers.ZeroHash);
 

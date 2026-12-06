@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <style>
+      .bg { fill: #0a0e1a; }
+      .panel { fill: #111827; stroke: #1f2937; stroke-width: 1.5; }
+      .hairline { stroke: #1f2937; stroke-width: 1; fill: none; }
+      .amber { fill: #f59e0b; }
+      .amber-stroke { stroke: #f59e0b; stroke-width: 2; fill: none; }
+      .ok-stroke { stroke: #10b981; stroke-width: 2; fill: none; }
+      .text-1 { fill: #f8fafc; font-family: ui-sans-serif, system-ui, sans-serif; }
+      .text-2 { fill: #94a3b8; font-family: ui-sans-serif, system-ui, sans-serif; }
+      .text-3 { fill: #64748b; font-family: ui-sans-serif, system-ui, sans-serif; }
+      .mono { font-family: ui-monospace, "Cascadia Code", monospace; }
+      .label { font-size: 14px; font-weight: 600; letter-spacing: 0.08em; }
+      .title { font-size: 56px; font-weight: 700; letter-spacing: -0.02em; }
+      .card-title { font-size: 25px; font-weight: 650; }
+      .copy { font-size: 19px; }
+      .number { font-size: 16px; font-weight: 700; }
+    </style>
+  </defs>
+
+  <rect class="bg" width="1920" height="1080"/>
+  <text x="88" y="94" class="text-3 label mono">GUARDRAIL · PAYMENT CONTROLS</text>
+  <line class="hairline" x1="88" y1="124" x2="1832" y2="124"/>
+  <text x="88" y="230" class="text-1 title">Rules before the transfer</text>
+  <text x="88" y="282" class="text-2 copy">Three payment risks, addressed by rules enforced inside GuardVault.</text>
+
+  <g>
+    <rect class="panel" x="88" y="360" width="544" height="376" rx="8"/>
+    <rect class="amber" x="88" y="360" width="6" height="376" rx="3"/>
+    <circle cx="144" cy="426" r="25" class="amber-stroke"/>
+    <text x="144" y="432" text-anchor="middle" class="text-1 number">01</text>
+    <text x="128" y="520" class="text-1 card-title">Address-copy errors</text>
+    <text x="128" y="576" class="text-2 copy">Check the payout address</text>
+    <text x="128" y="608" class="text-2 copy">against its registered handle.</text>
+    <text x="128" y="682" class="text-3 label mono">ON-CHAIN HANDLE VERIFICATION</text>
+  </g>
+
+  <g>
+    <rect class="panel" x="688" y="360" width="544" height="376" rx="8"/>
+    <rect class="amber" x="688" y="360" width="6" height="376" rx="3"/>
+    <circle cx="744" cy="426" r="25" class="amber-stroke"/>
+    <text x="744" y="432" text-anchor="middle" class="text-1 number">02</text>
+    <text x="728" y="520" class="text-1 card-title">Premature payment</text>
+    <text x="728" y="576" class="text-2 copy">Keep funds in escrow until</text>
+    <text x="728" y="608" class="text-2 copy">settlement or cancellation.</text>
+    <text x="728" y="682" class="text-3 label mono">PAYER RECOVERY PATH</text>
+  </g>
+
+  <g>
+    <rect class="panel" x="1288" y="360" width="544" height="376" rx="8"/>
+    <rect class="amber" x="1288" y="360" width="6" height="376" rx="3"/>
+    <circle cx="1344" cy="426" r="25" class="amber-stroke"/>
+    <text x="1344" y="432" text-anchor="middle" class="text-1 number">03</text>
+    <text x="1328" y="520" class="text-1 card-title">Unscoped agent spend</text>
+    <text x="1328" y="576" class="text-2 copy">Enforce spending caps</text>
+    <text x="1328" y="608" class="text-2 copy">and owner revocation.</text>
+    <text x="1328" y="682" class="text-3 label mono">CONTRACT-ENFORCED POLICY</text>
+  </g>
+
+  <line class="hairline" x1="88" y1="836" x2="1832" y2="836"/>
+  <path d="M88 904H1832" class="ok-stroke"/>
+  <text x="88" y="900" class="text-2 copy">No custodian holds the funds. The payment rules live with the assets.</text>
+</svg>

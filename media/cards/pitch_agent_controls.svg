@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <style>
+      .bg { fill: #0a0e1a; }
+      .panel { fill: #111827; stroke: #1f2937; stroke-width: 1.5; }
+      .hairline { stroke: #1f2937; stroke-width: 1; fill: none; }
+      .amber { fill: #f59e0b; }
+      .amber-stroke { stroke: #f59e0b; stroke-width: 2.5; fill: none; }
+      .ok { fill: #10b981; }
+      .ok-stroke { stroke: #10b981; stroke-width: 2.5; fill: none; }
+      .text-1 { fill: #f8fafc; font-family: ui-sans-serif, system-ui, sans-serif; }
+      .text-2 { fill: #94a3b8; font-family: ui-sans-serif, system-ui, sans-serif; }
+      .text-3 { fill: #64748b; font-family: ui-sans-serif, system-ui, sans-serif; }
+      .mono { font-family: ui-monospace, "Cascadia Code", monospace; }
+      .label { font-size: 14px; font-weight: 600; letter-spacing: 0.08em; }
+      .title { font-size: 54px; font-weight: 700; letter-spacing: -0.02em; }
+      .row-title { font-size: 23px; font-weight: 650; }
+      .row-sub { font-size: 17px; }
+      .chip { font-size: 13px; font-weight: 600; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#f59e0b"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" width="1920" height="1080"/>
+  <text x="88" y="94" class="text-3 label mono">GUARDRAIL · SCOPED AGENT SPENDING</text>
+  <line class="hairline" x1="88" y1="124" x2="1832" y2="124"/>
+  <text x="88" y="228" class="text-1 title">An agent never gets a blank check</text>
+  <text x="88" y="280" class="text-2 row-sub">GuardVault evaluates each card against owner-defined policy.</text>
+
+  <rect class="panel" x="88" y="364" width="1100" height="420" rx="8"/>
+  <rect class="amber" x="88" y="364" width="6" height="420" rx="3"/>
+
+  <circle cx="158" cy="452" r="25" class="amber-stroke"/>
+  <text x="158" y="458" text-anchor="middle" class="text-1 chip">01</text>
+  <text x="216" y="450" class="text-1 row-title">Spending cap</text>
+  <text x="216" y="482" class="text-2 row-sub">Maximum amount is set by the owner</text>
+  <line class="hairline" x1="144" y1="516" x2="1128" y2="516"/>
+
+  <circle cx="158" cy="584" r="25" class="amber-stroke"/>
+  <text x="158" y="590" text-anchor="middle" class="text-1 chip">02</text>
+  <text x="216" y="582" class="text-1 row-title">Daily spending cap</text>
+  <text x="216" y="614" class="text-2 row-sub">UTC-day limit, enforced per treasury</text>
+  <line class="hairline" x1="144" y1="648" x2="1128" y2="648"/>
+
+  <circle cx="158" cy="716" r="25" class="ok-stroke"/>
+  <text x="158" y="722" text-anchor="middle" class="text-1 chip">03</text>
+  <text x="216" y="714" class="text-1 row-title">Owner kill-switch</text>
+  <text x="216" y="746" class="text-2 row-sub">The card can be revoked on-chain at any time</text>
+
+  <rect class="panel" x="1300" y="404" width="532" height="340" rx="8"/>
+  <text x="1352" y="468" class="text-3 label mono">EXECUTION PATH</text>
+  <rect x="1352" y="516" width="164" height="80" rx="6" class="panel"/>
+  <text x="1434" y="564" text-anchor="middle" class="text-1 row-title">Agent</text>
+  <path d="M1516 556H1604" class="amber-stroke" marker-end="url(#arrow)"/>
+  <rect x="1624" y="516" width="164" height="80" rx="6" class="panel"/>
+  <text x="1706" y="564" text-anchor="middle" class="text-1 row-title">GuardVault</text>
+  <text x="1352" y="650" class="text-2 row-sub">Policy checked by the contract</text>
+  <text x="1352" y="682" class="text-3 chip mono">PER-TX CAP · DAILY CAP · REVOCATION</text>
+
+  <line class="hairline" x1="88" y1="824" x2="1832" y2="824"/>
+  <text x="88" y="884" class="text-2 row-sub">Automation receives bounded authority, not custody of the treasury.</text>
+</svg>

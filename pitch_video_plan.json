@@ -1,0 +1,109 @@
+{
+  "format": "16:9",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "padEnd": 0.4,
+  "ass": "pitch_video.ass",
+  "scenes": [
+    {
+      "id": "01_risk",
+      "type": "video",
+      "video": "media/clips/01_hook.webm",
+      "trimStart": 2.5,
+      "fit": "pad",
+      "audio": "media/audio/pitch_01_risk.wav",
+      "overlays": [
+        {
+          "type": "callout",
+          "text": "Payments are final",
+          "x": 0.5,
+          "y": 0.12,
+          "startSec": 0.7,
+          "endSec": 4.4,
+          "accent": "amber"
+        }
+      ]
+    },
+    {
+      "id": "02_proposition",
+      "type": "card",
+      "svg": "media/cards/pitch_rules.svg",
+      "png": "media/cards/pitch_rules.png",
+      "zoom": true,
+      "audio": "media/audio/pitch_02_proposition.wav"
+    },
+    {
+      "id": "03_payee_handle",
+      "type": "video",
+      "video": "media/clips/pitch_handle_live.webm",
+      "trimStart": 2.3,
+      "fit": "pad",
+      "audio": "media/audio/pitch_03_payee.wav",
+      "overlays": [
+        {
+          "type": "callout",
+          "text": "Verify handle and address",
+          "x": 0.5,
+          "y": 0.12,
+          "startSec": 1.0,
+          "endSec": 5.0,
+          "accent": "amber"
+        }
+      ]
+    },
+    {
+      "id": "04_cancellable_escrow",
+      "type": "card",
+      "svg": "media/cards/04_tradeoff.svg",
+      "png": "media/cards/04_tradeoff.png",
+      "zoom": true,
+      "audio": "media/audio/pitch_04_escrow.wav"
+    },
+    {
+      "id": "05_scoped_agents",
+      "type": "card",
+      "svg": "media/cards/pitch_agent_controls.svg",
+      "png": "media/cards/pitch_agent_controls.png",
+      "zoom": true,
+      "audio": "media/audio/pitch_05_agents.wav"
+    },
+    {
+      "id": "06_live_proof",
+      "type": "video",
+      "video": "media/clips/demo_proofs_live.webm",
+      "trimStart": 7.5,
+      "trimEnd": 20.6,
+      "speed": 1.4,
+      "fit": "pad",
+      "audio": "media/audio/pitch_06_proof.wav",
+      "overlays": [
+        {
+          "type": "callout",
+          "text": "Four live proof transactions",
+          "x": 0.5,
+          "y": 0.12,
+          "startSec": 0.8,
+          "endSec": 4.8,
+          "accent": "amber"
+        }
+      ]
+    },
+    {
+      "id": "07_verification",
+      "type": "card",
+      "svg": "media/cards/05_verification.svg",
+      "png": "media/cards/05_verification.png",
+      "zoom": true,
+      "audio": "media/audio/pitch_07_verification.wav"
+    },
+    {
+      "id": "08_cta",
+      "type": "card",
+      "svg": "media/cards/pitch_cta.svg",
+      "png": "media/cards/pitch_cta.png",
+      "zoom": true,
+      "audio": "media/audio/pitch_08_cta.wav"
+    }
+  ]
+}
